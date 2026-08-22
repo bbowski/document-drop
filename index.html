@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Run This League</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      text-align: center;
+      transition: background 0.3s, color 0.3s;
+      background: url('https://images.unsplash.com/photo-1502877828070-33c8be5f1a5f?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat fixed;
+      color: #333;
+    }
+
+    /* DARK MODE */
+    body.dark {
+      background: #111;
+      color: #eee;
+    }
+    body.dark .container {
+      background: #222;
+      color: #eee;
+      box-shadow: 0 0 20px rgba(255,255,255,0.1);
+    }
+    body.dark .download-btn {
+      background: #00aaff;
+    }
+    body.dark table {
+      background: #222;
+      color: #eee;
+    }
+    body.dark th {
+      background: #333;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    p {
+      margin-bottom: 30px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .download-btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: #0078ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: 0.2s;
+    }
+    .download-btn:hover {
+      background: #005fcc;
+    }
+
+    /* TABLE */
+    table {
+      width: 100%;
+      margin-top: 20px;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 14px;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background: #0078ff;
+      color: white;
+      text-transform: uppercase;
+    }
+
+    /* DARK MODE TOGGLE BUTTON */
+    #toggleDark {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 10px 15px;
+      background: #0078ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="toggleDark">Toggle Dark Mode</button>
+
+  <div class="container">
+    <h1>Let me tell you something Run This League maniacs!</h1>
+    <p>These files are just too sweet.</p>
+
+    <!-- DOWNLOAD TABLE -->
+    <table>
+      <tr>
+        <th>File Name</th>
+        <th>Description</th>
+        <th>Download</th>
+      </tr>
+      <tr>
+        <td>2025_QB_Data.xlsx</td>
+        <td>2025 Fantasy Football Data</td>
+        <td><a class="download-btn" href="2025_QB_Data.xlsx" download>📊 Download</a></td>
+      </tr>
+      <tr>
+        <td>comingsoonplaceholder.xlsx</td>
+        <td>Future League Data</td>
+        <td><a class="download-btn" href="comingsoonplaceholder.xlsx" download>📥 Download</a></td>
+      </tr>
+      <tr>
+        <td>file3.xlsx</td>
+        <td>Misc League File</td>
+        <td><a class="download-btn" href="file3.xlsx" download>📥 Download</a></td>
+      </tr>
+    </table>
+
+  </div>
+
+  <script>
+    const toggle = document.getElementById('toggleDark');
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+    });
+  </script>
+
+</body>
+</html>
